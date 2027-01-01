@@ -1,0 +1,6 @@
+name: Nationing
+main: winterliy.nationing.Nationing
+version: '${version}'
+api-version: '26.3'
+libraries:
+  - org.jetbrains.kotlin:kotlin-stdlib:2.4.21
