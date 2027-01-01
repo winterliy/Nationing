@@ -2,7 +2,7 @@ package winterliy.nationing
 
 import java.util.UUID
 
-enum class Power { APPOINT, DISMISS, PROPOSE_AMENDMENT, RATIFY, APPROVE_BUDGET }
+enum class Power { APPOINT, DISMISS, PROPOSE_AMENDMENT, RATIFY, APPROVE_BUDGET, CITIZENSHIP, TERRITORY, TAX }
 
 data class Office(val institution: String, val title: String)
 
